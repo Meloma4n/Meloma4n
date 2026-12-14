@@ -4,7 +4,6 @@
 
 <br><br>
 
-<img src="./assets/signal.svg" width="900" alt="Ember Command GitHub telemetry" />
 
 <br><br>
 
